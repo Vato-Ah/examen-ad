@@ -1,5 +1,8 @@
+<<<<<<< HEAD
 # Examen AD — API de Países + PBX VoIP en Docker
 
+=======
+>>>>>>> bcb96f50dc6a1f8761149c9d1b8dc614debb7be4
 **Autor:** Marcelo Navarro  
 **Materia:** Aplicaciones Distribuidas  
 **Institución:** Tecnológico Universitario Rumiñahui  
