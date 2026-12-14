@@ -1,12 +1,3 @@
-¡Excelente! El repositorio ya está en GitHub y se ve limpio. Veo que tienes las carpetas `asterisk`, `backend`, `frontend` y los archivos de configuración (`compose.yaml`, `.env.example`, `.gitignore`). Todo en orden.
-
-Ahora, para cerrar el proyecto con broche de oro, aquí tienes el **README.md definitivo**. Este documento no solo explica qué hiciste, sino que **anticipa las preguntas del profesor** y demuestra que entiendes la arquitectura distribuida (no solo copiaste código).
-
-Copia y pega esto en tu archivo `README.md` local, haz commit y push desde GitHub Desktop:
-
-```markdown
-# Examen AD — API de Países + PBX VoIP en Docker
-
 **Autor:** Marcelo Navarro  
 **Materia:** Aplicaciones Distribuidas  
 **Institución:** Tecnológico Universitario Rumiñahui  
