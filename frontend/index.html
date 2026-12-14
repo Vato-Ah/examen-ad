@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Países - Examen AD</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Catálogo de Países</h1>
+        
+        <!-- Requisito 19: Aviso visible de errores -->
+        <div id="alertBox" class="alert hidden"></div>
+
+        <!-- Requisito 17: Formulario para crear y editar -->
+        <form id="paisForm" class="form">
+            <input type="hidden" id="paisId">
+            <div class="form-group">
+                <input type="text" id="nombre" placeholder="Nombre" required>
+                <input type="text" id="capital" placeholder="Capital" required>
+            </div>
+            <div class="form-group">
+                <input type="text" id="idioma" placeholder="Idioma" required>
+                <input type="text" id="moneda" placeholder="Moneda" required>
+            </div>
+            <div class="form-actions">
+                <button type="submit" id="btnGuardar">Guardar País</button>
+                <button type="button" id="btnCancelar" class="hidden">Cancelar</button>
+            </div>
+            <!-- Requisito 18: Mensajes de validación Joi -->
+            <div id="validationMsg" class="validation-msg hidden"></div>
+        </form>
+
+        <!-- Requisito 16: Tabla con los países -->
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Nombre</th>
+                    <th>Capital</th>
+                    <th>Idioma</th>
+                    <th>Moneda</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="tablaPaises">
+                <tr><td colspan="6">Cargando...</td></tr>
+            </tbody>
+        </table>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
