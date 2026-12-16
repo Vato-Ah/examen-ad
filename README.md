@@ -5,6 +5,7 @@
 **Materia:** Aplicaciones Distribuidas  
 **Institución:** Tecnológico Universitario Rumiñahui  
 **Fecha:** 14/12/2026  
+**Link a Youtube:** https://youtu.be/8sHfvbgjH-w
 
 Sistema distribuido que integra una API REST de gestión de países (Node.js + MySQL) y un PBX VoIP (Asterisk), orquestados mediante Docker Compose en una red interna aislada. El frontend corre nativamente en el host (fuera de contenedores) para cumplir con los requisitos de despliegue híbrido.
 
@@ -122,11 +123,11 @@ Invoke-RestMethod http://localhost:3000/api/salud
 ```powershell
 # Simular caída de BD
 docker compose stop db
-# Recargar frontend → Debe aparecer alerta roja 503
+# Recargar frontend | Debe aparecer alerta roja 503
 
 # Recuperar servicio
 docker compose start db
-# Recargar → Tabla vuelve sin reiniciar backend
+# Recargar | Tabla vuelve sin reiniciar backend
 ```
 
 ---
